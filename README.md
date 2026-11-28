@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:7c3aed&height=200&section=header&text=Irene%20Busah&fontSize=60&fontColor=ffffff&fontAlignY=36&desc=Backend%20%26%20AI%2FML%20Engineer&descAlignY=58&descSize=20&descColor=e6f4f2&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0f766e,100:7c3aed&height=200&section=header&text=Irene%20Busah&fontSize=60&fontColor=ffffff&fontAlignY=40&desc=Backend%20%26amp%3B%20AI%2FML%20Engineer&descAlignY=62&descSize=20&animation=fadeIn" width="100%" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2DD4BF&center=true&vCenter=true&width=640&lines=I+build+APIs%2C+data+pipelines+and+ML+systems;Reliable+in+production%2C+not+just+in+notebooks;LLM+systems+%C2%B7+MLOps+%C2%B7+Distributed+backends;CMU+MSIT+%E2%80%94+Data+Science+%26+Applied+ML)](https://irene-busah.github.io/portfolio/)
 
